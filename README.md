@@ -1,25 +1,73 @@
-# Midnight Purple: a qBittorrent theme
+<div align="center">
 
-A dark, minimal UI theme for qBittorrent 5.x, made to match a KDE Plasma desktop
-using the Breeze Black color scheme with a purple accent.
+# Midnight Purple: a dark qBittorrent theme
 
-- Near-black backgrounds with a purple accent
-- Square rows with thin dividers and a muted selection
-- Flat sidebar with an accent bar on the selected filter
-- Underlined tabs, small corner radii, thin scrollbars
-- Status colors: green downloading, purple seeding, amber stalled, blue checking, red errors
+**A modern, minimal dark theme for qBittorrent 5 with a purple accent.**
+Clean flat sidebar, square rows, subtle selection and thin scrollbars. Works on Windows, Linux and macOS.
 
-Best with **Preferences → Behavior → Use icons from system theme** (e.g. Papirus Dark)
-and the toolbar set to **Icons Only**.
+[![Download](https://img.shields.io/github/v/release/MrKaito333/qbittorrent-midnight-purple?style=flat-square&label=download&color=7e57c2&labelColor=0d0d0e)](https://github.com/MrKaito333/qbittorrent-midnight-purple/releases/latest)
+![qBittorrent 5.x](https://img.shields.io/badge/qBittorrent-5.x-7e57c2?style=flat-square&labelColor=0d0d0e)
+![Platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-supported-7e57c2?style=flat-square&labelColor=0d0d0e)
+![License](https://img.shields.io/github/license/MrKaito333/qbittorrent-midnight-purple?style=flat-square&color=7e57c2&labelColor=0d0d0e)
+
+<img src="assets/screenshot.png" width="900" alt="qBittorrent with the Midnight Purple dark theme: flat sidebar, dark transfer list and purple accents" />
+
+</div>
+
+## Features
+
+- **True dark UI**: near-black backgrounds that are easy on the eyes and look great on OLED screens
+- **Purple accent** on selection, progress bars, focused inputs and active tabs
+- **Professional layout**: square rows with thin dividers, flat sidebar with an accent bar, underlined tabs
+- **Thin, quiet scrollbars** and small corner radii
+- **Color-coded torrent states**: green downloading, purple seeding, amber stalled, blue checking, red errors
+- Full palette for the log and RSS views, not just the main window
+- Pure Qt stylesheet (QSS) + `config.json` colors. Nothing to install besides the theme file.
 
 ## Install
 
-1. Put this folder somewhere permanent, e.g. `~/.local/share/qbittorrent-themes/midnight-purple`.
-2. In qBittorrent: **Tools → Preferences → Behavior → Use custom UI Theme**.
-3. Pick `config.json` from this folder using its **full path** (qBittorrent does not expand `~`).
-4. Restart qBittorrent (File → Exit, then open it again).
+### Option 1: one file (recommended)
+
+1. Download **`midnight-purple.qbtheme`** from the [latest release](https://github.com/MrKaito333/qbittorrent-midnight-purple/releases/latest).
+2. In qBittorrent open **Tools → Options → Behavior**.
+3. Tick **Use custom UI Theme** and select the `.qbtheme` file.
+4. Restart qBittorrent.
+
+### Option 2: theme folder (easy to customize)
+
+1. Clone or download this repository:
+   ```sh
+   git clone https://github.com/MrKaito333/qbittorrent-midnight-purple.git
+   ```
+2. In **Tools → Options → Behavior → Use custom UI Theme**, pick `config.json` from the folder.
+   Use the **full path**: qBittorrent does not expand `~`.
+3. Restart qBittorrent.
+
+Edit `stylesheet.qss` or the colors in `config.json`, then restart to see your changes.
+
+## Recommended settings
+
+- **Tools → Options → Behavior → Use icons from system theme**, with a monochrome icon set such as Papirus Dark
+- Right-click the toolbar → **Icons Only** for a cleaner toolbar
+- On Linux, the **Fusion** or **Breeze** Qt style gives the most consistent result
+
+## Compatibility
+
+| qBittorrent | Windows | Linux (incl. Flatpak) | macOS |
+|---|---|---|---|
+| 5.x | ✅ | ✅ | ✅ |
+| 4.6 | should work, untested | should work, untested | should work, untested |
+
+Tested on qBittorrent 5.3.1 (Flatpak) on KDE Plasma 6.
 
 ## Files
 
-- `config.json`: palette and torrent state colors
-- `stylesheet.qss`: the Qt stylesheet
+| File | What it does |
+|---|---|
+| `stylesheet.qss` | Qt stylesheet: layout, spacing, borders, scrollbars, tabs |
+| `config.json` | Palette and colors for torrent states, log and RSS |
+| `midnight-purple.qbtheme` | Both files bundled for one-click install (in Releases) |
+
+## License
+
+[MIT](LICENSE)
