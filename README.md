@@ -19,6 +19,7 @@ Clean flat sidebar, square rows, subtle selection and thin scrollbars. Works on 
 - **True dark UI**: near-black backgrounds that are easy on the eyes and look great on OLED screens
 - **Purple accent** on selection, progress bars, focused inputs and active tabs
 - **Professional layout**: square rows with thin dividers, flat sidebar with an accent bar, underlined tabs
+- **White monochrome icons** in the toolbar, sidebar and settings
 - **Thin, quiet scrollbars** and small corner radii
 - **Color-coded torrent states**: green downloading, purple seeding, amber stalled, blue checking, red errors
 - Full palette for the log and RSS views, not just the main window
@@ -47,7 +48,7 @@ Edit `stylesheet.qss` or the colors in `config.json`, then restart to see your c
 
 ## Recommended settings
 
-- **Tools → Options → Behavior → Use icons from system theme**, with a monochrome icon set such as Papirus Dark
+- Leave **Use icons from system theme** unticked, or your system icons will replace the white ones
 - Right-click the toolbar → **Icons Only** for a cleaner toolbar
 - On Linux, the **Fusion** or **Breeze** Qt style gives the most consistent result
 
@@ -60,14 +61,24 @@ Edit `stylesheet.qss` or the colors in `config.json`, then restart to see your c
 
 Tested on qBittorrent 5.3.1 (Flatpak) on KDE Plasma 6.
 
+## Building the `.qbtheme`
+
+```sh
+python build.py
+```
+
+This writes `dist/midnight-purple.qbtheme`. It needs only Python 3, no Qt. The file is left uncompressed on purpose: zstd-compressed themes fail to load on some qBittorrent builds, including the Windows one.
+
 ## Files
 
 | File | What it does |
 |---|---|
 | `stylesheet.qss` | Qt stylesheet: layout, spacing, borders, scrollbars, tabs |
 | `config.json` | Palette and colors for torrent states, log and RSS |
-| `midnight-purple.qbtheme` | Both files bundled for one-click install (in Releases) |
+| `icons/` | White versions of qBittorrent's icons |
+| `build.py` | Packs the theme into the `.qbtheme` |
+| `midnight-purple.qbtheme` | Everything bundled for one-click install (in Releases) |
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE), except the icons in `icons/`, which are recolored from qBittorrent and keep [its license](icons/LICENSE.md) (GPL-3.0-or-later).
