@@ -3,14 +3,14 @@
 # Midnight Purple: a dark qBittorrent theme
 
 **A modern, minimal dark theme for qBittorrent 5 with a purple accent.**
-Clean flat sidebar, square rows, subtle selection and thin scrollbars. Works on Windows, Linux and macOS.
+Clean flat sidebar, square rows, subtle selection and thin scrollbars. Tested on Windows and Linux.
 
 [![Download](https://img.shields.io/github/v/release/MrKaito333/qbittorrent-midnight-purple?style=flat-square&label=download&color=7e57c2&labelColor=0d0d0e)](https://github.com/MrKaito333/qbittorrent-midnight-purple/releases/latest)
 ![qBittorrent 5.x](https://img.shields.io/badge/qBittorrent-5.x-7e57c2?style=flat-square&labelColor=0d0d0e)
-![Platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-supported-7e57c2?style=flat-square&labelColor=0d0d0e)
+![Tested platforms](https://img.shields.io/badge/Windows%20%7C%20Linux-tested-7e57c2?style=flat-square&labelColor=0d0d0e)
 ![License](https://img.shields.io/github/license/MrKaito333/qbittorrent-midnight-purple?style=flat-square&color=7e57c2&labelColor=0d0d0e)
 
-<img src="assets/screenshot.png" width="900" alt="qBittorrent with the Midnight Purple dark theme: flat sidebar, dark transfer list and purple accents" />
+<img src="assets/screenshot.png" width="900" alt="qBittorrent with the Midnight Purple dark theme: white icons, dark transfer list and purple progress bars" />
 
 </div>
 
@@ -54,12 +54,13 @@ Edit `stylesheet.qss` or the colors in `config.json`, then restart to see your c
 
 ## Compatibility
 
-| qBittorrent | Windows | Linux (incl. Flatpak) | macOS |
-|---|---|---|---|
-| 5.x | ✅ | ✅ | ✅ |
-| 4.6 | should work, untested | should work, untested | should work, untested |
+| Platform | qBittorrent | What was tested |
+|---|---|---|
+| Windows 11 | 5.3.1 | v1.0.1 `.qbtheme` |
+| Linux (Flatpak, KDE Plasma 6) | 5.3.1 | Theme folder, before the v1.0.1 changes |
+| macOS | | Not tested |
 
-Tested on qBittorrent 5.3.1 (Flatpak) on KDE Plasma 6.
+The v1.0.1 `.qbtheme` and white icons have not been tried on Linux yet. They should work there and on macOS, and qBittorrent 4.6 should work too, but none of that is confirmed.
 
 ## Building the `.qbtheme`
 
